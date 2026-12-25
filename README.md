@@ -1,64 +1,71 @@
 # Weather Application
 
-A responsive weather application built using React and Material UI that retrieves real-time weather information using the OpenWeatherMap Current Weather API.
+A responsive weather application built using React and Material UI that provides real-time weather information for cities around the world using the OpenWeatherMap Current Weather API.
 
-**Student:** S. Pavan  
-**Domain:** Frontend Development  
-**Live Link:** https://weather-application-ebon-alpha.vercel.app
+## Student Details
 
-## 1. Overview
+- **Student Name:** S. Pavan
+- **Domain:** Frontend Development
+- **Project:** Weather Application
 
-The Weather Application allows users to search for different cities and view their current weather conditions. It displays temperature, minimum and maximum temperatures, humidity, weather description and wind speed.
+## Live Demo
 
-The application provides temperature unit conversion, weather-based visual indicators and error handling for invalid city searches and API failures.
+https://weather-application-ebon-alpha.vercel.app
 
-## 2. Tech Stack
+## Overview
+
+The Weather Application allows users to search for any city and view its current weather conditions. It displays temperature, minimum and maximum temperature, humidity, weather description, and wind speed.
+
+The application also provides Celsius and Fahrenheit conversion, weather-based temperature styling, loading indicators, input validation, and error handling.
+
+## Technologies Used
 
 - React 18
 - Vite
 - JavaScript
 - Material UI (MUI)
 - Emotion
+- Material UI Icons
 - OpenWeatherMap Current Weather API
-- CSS
+- ESLint
 
-## 3. Features
+## Features
 
 - Search weather information by city name.
-- Validate city search input.
-- Display current temperature, minimum and maximum temperatures.
-- Display humidity, weather description and wind speed.
-- Show weather-based icons and visual indicators.
-- Highlight temperatures above 30°C and below 10°C.
-- Display a special snowy condition for temperatures at or below 0°C.
+- Display current temperature.
+- Show minimum and maximum temperatures.
+- Display humidity and wind speed.
+- Show weather conditions and descriptions.
 - Switch between Celsius and Fahrenheit.
-- Display loading and error states.
-- Show the last-updated timestamp after successful searches.
-- Load default weather information when the application starts.
+- Temperature-based visual styling.
+- Weather-specific icons.
+- Loading indicator while fetching data.
+- Error handling for invalid cities and API failures.
+- Display the last updated time.
+- Responsive user interface.
 
-## 4. Project Structure
+## Project Structure
 
 ```text
 weather-application/
+├── eslint.config.js
 ├── index.html
 ├── package.json
 ├── package-lock.json
-├── .gitignore
-├── .env.example
 ├── README.md
 └── src/
-    ├── main.jsx
     ├── App.jsx
-    ├── WeatherApp.jsx
     ├── components/
-    │   ├── SearchBox.jsx
+    │   ├── ButtonTest.jsx
     │   ├── InfoBox.jsx
-    │   └── ButtonTest.jsx
-    └── services/
-        └── weatherApi.js
+    │   └── SearchBox.jsx
+    ├── main.jsx
+    ├── services/
+    │   └── weatherApi.js
+    └── WeatherApp.jsx
 ```
 
-## 5. Getting Started
+## Getting Started
 
 ### Prerequisites
 
@@ -70,80 +77,92 @@ weather-application/
 
 1. Clone the repository:
 
-```bash
-git clone https://github.com/pavans111/Weather-Application.git
-```
+   ```bash
+   git clone https://github.com/pavans111/Weather-Application.git
+   ```
 
-2. Open the project folder:
+2. Navigate to the project folder:
 
-```bash
-cd Weather-Application
-```
+   ```bash
+   cd Weather-Application
+   ```
 
 3. Install dependencies:
 
-```bash
-npm install
-```
+   ```bash
+   npm install
+   ```
 
 4. Create a `.env` file in the project root.
 
 5. Add your OpenWeatherMap API key:
 
-```env
-VITE_OPENWEATHER_API_KEY=your_api_key_here
-```
+   ```env
+   VITE_OPENWEATHER_API_KEY=your_api_key_here
+   ```
 
 6. Start the development server:
 
-```bash
-npm run dev
-```
+   ```bash
+   npm run dev
+   ```
 
 7. Open the local URL displayed in the terminal.
 
-## 6. Environment Variables
+## Environment Variables
 
 | Variable | Description |
 |---|---|
-| VITE_OPENWEATHER_API_KEY | API key used to access OpenWeatherMap Current Weather Data |
+| `VITE_OPENWEATHER_API_KEY` | OpenWeatherMap API key |
 
-**Security:** The actual `.env` file is excluded from GitHub. Only `.env.example` containing the placeholder is included in the repository.
+**Note:** The `.env` file is excluded from GitHub using `.gitignore`. Never upload your actual API key to a public repository.
 
-## 7. API Reference
+## API Used
 
-**Provider:** OpenWeatherMap
+**OpenWeatherMap Current Weather API**
 
-**API:** Current Weather Data API
+Endpoint:
 
-**Endpoint:**
+`https://api.openweathermap.org/data/2.5/weather`
 
-```text
-https://api.openweathermap.org/data/2.5/weather
-```
+The API provides current weather information based on the searched city.
 
-The application retrieves current weather information based on the searched city.
+Official documentation: https://openweathermap.org/current
 
-## 8. Build
+## Available Commands
 
-To create a production build, run:
+| Command | Description |
+|---|---|
+| `npm run dev` | Start development server |
+| `npm run build` | Build the production application |
+| `npm run preview` | Preview production build |
+| `npm run lint` | Check code quality using ESLint |
 
-```bash
-npm run build
-```
+## Testing
 
-The production files are generated in the `dist` directory.
+The application was tested for:
 
-## 9. Screenshots
+- Searching different cities.
+- Empty and invalid city inputs.
+- Displaying temperature and weather details.
+- Celsius and Fahrenheit conversion.
+- Temperature-based styling.
+- Loading and error states.
+- Last-updated timestamp.
+- Live deployment functionality.
 
-Screenshots of the application will be added here after preparing the final project documentation.
+## Deployment
 
-## 10. Known Limitations
+The application is deployed using **Vercel**.
 
-- The application requires an active internet connection.
-- A valid OpenWeatherMap API key is required to retrieve weather information.
-- Weather information is limited to the OpenWeatherMap Current Weather API.
+Live URL: https://weather-application-ebon-alpha.vercel.app
 
----
+## Limitations
 
-**Developed as part of the SapphireIQ Frontend Internship.**
+- An internet connection is required to retrieve weather information.
+- Weather data depends on the availability and accuracy of the OpenWeatherMap API.
+- An active and valid API key is required.
+
+## Conclusion
+
+The Weather Application demonstrates the use of React, Material UI, API integration, state management, and responsive frontend development to provide a simple and user-friendly weather experience.
