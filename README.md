@@ -4,7 +4,7 @@ A responsive weather application built using React and Material UI that retrieve
 
 **Student:** S. Pavan  
 **Domain:** Frontend Development  
-**Live Link:** Deployment pending
+**Live Link:** https://weather-application-ebon-alpha.vercel.app
 
 ## 1. Overview
 
